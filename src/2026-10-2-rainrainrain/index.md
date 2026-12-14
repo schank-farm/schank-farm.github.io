@@ -24,7 +24,7 @@ The evening sky is gorgeous, and corn at sunset becomes a new iPhone wallpaper b
 
 [![Keith & Larry](keith-larry.jpg)](keith-larry.jpg)
 
-[![Shelley Putt Putt](shelly-putt.jpg)](shelley-putt.jpg)
+[![Shelley Putt Putt](shelley-putt.jpg)](shelley-putt.jpg)
 
 [![Sunset](corn-sunset.jpg)](corn-sunset.jpg)
 
